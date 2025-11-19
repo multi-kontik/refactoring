@@ -1,2 +1,3 @@
-b6cf19d (HEAD -> main, origin/main, origin/HEAD) Task 1.1
+bf253a2 Task 1.2
+b6cf19d Task 1.1
 288e497 Initial commit
